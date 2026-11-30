@@ -3408,5 +3408,16 @@
         "QTY": "1",
         "VỊ TRÍ": "Temp",
         "PIC": "LY"
+    },
+    {
+        "DATE": "11/30/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "VÃNG LAI",
+        "PART NUMBER": "HEAD",
+        "DETAIL": "1 HEAD RH08 \nHB1012    3566",
+        "QTY": "1",
+        "VỊ TRÍ": "SHR",
+        "PIC": "LY"
     }
 ]
