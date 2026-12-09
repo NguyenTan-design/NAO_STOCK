@@ -3771,5 +3771,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKS046",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2AGTHJ002200",
+        "DETAIL": "JIG",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS046",
+        "PIC": "LY"
     }
 ]
