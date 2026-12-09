@@ -3892,5 +3892,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKS046",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "T60187",
+        "DETAIL": "\"Driver\nRTD120CN\"",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS052",
+        "PIC": "LY"
     }
 ]
