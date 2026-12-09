@@ -3859,5 +3859,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKS047",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "AA6HZ00",
+        "DETAIL": "Nozzle",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS058",
+        "PIC": "LY"
     }
 ]
