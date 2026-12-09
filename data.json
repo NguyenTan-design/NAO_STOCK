@@ -4266,5 +4266,16 @@
         "QTY": "20",
         "VỊ TRÍ": "NAO-LKS059",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2UHEMA000100",
+        "DETAIL": "\"Nozzle Station\nMA1002 (62 sockets)\"",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS053",
+        "PIC": "LY"
     }
 ]
