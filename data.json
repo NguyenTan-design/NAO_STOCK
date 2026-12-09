@@ -3562,5 +3562,16 @@
         "QTY": "2",
         "VỊ TRÍ": "NAO-LKS040",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/04/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2AHEGJ000901",
+        "DETAIL": "MARK CAMERA light amount adjustment jig",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS047",
+        "PIC": "LY"
     }
 ]
