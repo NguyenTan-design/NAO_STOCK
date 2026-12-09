@@ -3441,5 +3441,16 @@
         "QTY": "1",
         "VỊ TRÍ": "SHE",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/27",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "VÃNG LAI",
+        "PART NUMBER": "HEAD RH08",
+        "DETAIL": "RH08 -SN 3048",
+        "QTY": "1",
+        "VỊ TRÍ": "SHE",
+        "PIC": "LY"
     }
 ]
