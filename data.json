@@ -3529,5 +3529,16 @@
         "QTY": "2",
         "VỊ TRÍ": "NAO-LKS040",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2EGTBC049200",
+        "DETAIL": "PIN",
+        "QTY": "2",
+        "VỊ TRÍ": "NAO-LKS040",
+        "PIC": "LY"
     }
 ]
