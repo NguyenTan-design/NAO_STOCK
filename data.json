@@ -3738,5 +3738,16 @@
         "QTY": "5",
         "VỊ TRÍ": "NAO-LKS059",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "K74634",
+        "DETAIL": "Gauge",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS031",
+        "PIC": "LY"
     }
 ]
