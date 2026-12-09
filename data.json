@@ -3628,5 +3628,16 @@
         "QTY": "2",
         "VỊ TRÍ": "Floor",
         "PIC": "LY"
+    },
+    {
+        "DATE": "11/04/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2AHLYJ000200",
+        "DETAIL": "Screen Mask",
+        "QTY": "1",
+        "VỊ TRÍ": "floor",
+        "PIC": "LY"
     }
 ]
