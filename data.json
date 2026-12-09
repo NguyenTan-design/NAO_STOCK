@@ -3716,5 +3716,16 @@
         "QTY": "28",
         "VỊ TRÍ": "NAO-LKS059",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2AHENA002800",
+        "DETAIL": "Nozzle",
+        "QTY": "20",
+        "VỊ TRÍ": "NAO-LKS059",
+        "PIC": "LY"
     }
 ]
