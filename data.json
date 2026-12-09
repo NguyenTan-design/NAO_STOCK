@@ -3815,5 +3815,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKS058",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "AA0EL00",
+        "DETAIL": "Inspection Jig",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS052",
+        "PIC": "LY"
     }
 ]
