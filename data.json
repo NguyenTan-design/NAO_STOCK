@@ -4398,5 +4398,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-SHE-023",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "FMA",
+        "PART NUMBER": "2AGTBC001600",
+        "DETAIL": "Electrical BOX",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-SHE-018",
+        "PIC": "LY"
     }
 ]
