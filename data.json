@@ -3694,5 +3694,16 @@
         "QTY": "6",
         "VỊ TRÍ": "NAO-LKS046",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/09/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2MHEYJ016800",
+        "DETAIL": "Chip",
+        "QTY": "7",
+        "VỊ TRÍ": "NAO-LKS046",
+        "PIC": "LY"
     }
 ]
