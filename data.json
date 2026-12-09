@@ -3936,5 +3936,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKS047",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "K70522",
+        "DETAIL": "Tool",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS046",
+        "PIC": "LY"
     }
 ]
