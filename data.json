@@ -4387,5 +4387,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKN-001",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "FMA",
+        "PART NUMBER": "2AGTBA001000",
+        "DETAIL": "Control BOX",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-SHE-023",
+        "PIC": "LY"
     }
 ]
