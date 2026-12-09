@@ -4365,5 +4365,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKS052",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "FMA",
+        "PART NUMBER": "2AGKNX004100#",
+        "DETAIL": "Nozzle H24 1.8MELF",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKN-007",
+        "PIC": "LY"
     }
 ]
