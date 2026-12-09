@@ -3661,5 +3661,16 @@
         "QTY": "1",
         "VỊ TRÍ": "Floor",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/09/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2AHEHJ010000",
+        "DETAIL": "Bit",
+        "QTY": "1",
+        "VỊ TRÍ": "LKN046",
+        "PIC": "LY"
     }
 ]
