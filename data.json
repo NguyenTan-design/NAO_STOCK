@@ -4277,5 +4277,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKS053",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2UHEMF000200",
+        "DETAIL": "\"Nozzle Station\nMF1002 (87 sockets)\"",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS053",
+        "PIC": "LY"
     }
 ]
