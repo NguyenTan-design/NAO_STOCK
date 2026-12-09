@@ -3793,5 +3793,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKS046",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "A66330",
+        "DETAIL": "\"Pressure Gauge\nPG-100N-102R\"",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS031",
+        "PIC": "LY"
     }
 ]
