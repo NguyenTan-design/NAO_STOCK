@@ -3518,5 +3518,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKS051",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2AGKHA034800",
+        "DETAIL": "PIN",
+        "QTY": "2",
+        "VỊ TRÍ": "NAO-LKS040",
+        "PIC": "LY"
     }
 ]
