@@ -4145,5 +4145,16 @@
         "QTY": "20",
         "VỊ TRÍ": "NAO-LKS052",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2AHEHJ000100",
+        "DETAIL": "Driver",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKS052",
+        "PIC": "LY"
     }
 ]
