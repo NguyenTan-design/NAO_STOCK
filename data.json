@@ -4255,5 +4255,16 @@
         "QTY": "28",
         "VỊ TRÍ": "NAO-LKS058",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/08/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2AHEHJ005300",
+        "DETAIL": "Nozzle Jig",
+        "QTY": "20",
+        "VỊ TRÍ": "NAO-LKS059",
+        "PIC": "LY"
     }
 ]
