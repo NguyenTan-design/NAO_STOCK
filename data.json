@@ -4398,5 +4398,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-LKN052",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/15/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "SERVICE",
+        "PART NUMBER": "2AHEHJ027500",
+        "DETAIL": "Jig",
+        "QTY": "2",
+        "VỊ TRÍ": "NAO-LKN046",
+        "PIC": "LY"
     }
 ]
