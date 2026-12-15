@@ -4409,5 +4409,16 @@
         "QTY": "1",
         "VỊ TRÍ": "NAO-SHE-018",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/15/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "FMA",
+        "PART NUMBER": "2MHEHJ000401",
+        "DETAIL": "Jig",
+        "QTY": "1",
+        "VỊ TRÍ": "NAO-LKN052",
+        "PIC": "LY"
     }
 ]
