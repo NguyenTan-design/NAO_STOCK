@@ -4464,5 +4464,16 @@
         "QTY": "1",
         "VỊ TRÍ": "SHE",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/16/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "VÃNG LAI",
+        "PART NUMBER": "HEAD",
+        "DETAIL": "RH20 2972",
+        "QTY": "1",
+        "VỊ TRÍ": "SHE",
+        "PIC": "LY"
     }
 ]
