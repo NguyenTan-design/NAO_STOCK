@@ -4442,5 +4442,16 @@
         "QTY": "1",
         "VỊ TRÍ": "KHÁCH HÀNG",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/14/26",
+        "STATUS": "PART OUT",
+        "LOG": "",
+        "KHO": "FMV FOR SALE",
+        "PART NUMBER": "K3HBNS002600",
+        "DETAIL": "Squeegee Assy",
+        "QTY": "1",
+        "VỊ TRÍ": "KHÁCH HÀNG MƯỢN",
+        "PIC": "LY"
     }
 ]
