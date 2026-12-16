@@ -4420,5 +4420,16 @@
         "QTY": "1",
         "VỊ TRÍ": "KHÁCH HÀNG",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/14/26",
+        "STATUS": "PART OUT",
+        "LOG": "",
+        "KHO": "VÃNG LAI",
+        "PART NUMBER": "HEAD RH28",
+        "DETAIL": "RH28- SN 5161",
+        "QTY": "1",
+        "VỊ TRÍ": "KHÁCH HÀNG",
+        "PIC": "LY"
     }
 ]
