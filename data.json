@@ -4497,5 +4497,16 @@
         "QTY": "1",
         "VỊ TRÍ": "SHE",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/17/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "FMA",
+        "PART NUMBER": "2AHEHJ027700",
+        "DETAIL": "Head storage case for RH28/ RH08/ RH02 Head",
+        "QTY": "1",
+        "VỊ TRÍ": "SHE",
+        "PIC": "LY"
     }
 ]
