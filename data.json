@@ -4475,5 +4475,16 @@
         "QTY": "1",
         "VỊ TRÍ": "SHE",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/17/26",
+        "STATUS": "PART OUT",
+        "LOG": "",
+        "KHO": "VÃNG LAI",
+        "PART NUMBER": "HEAD",
+        "DETAIL": "1 HEAD RH08 \nHB1012    3566",
+        "QTY": "1",
+        "VỊ TRÍ": "KHÁCH HÀNG BU11",
+        "PIC": "LY"
     }
 ]
