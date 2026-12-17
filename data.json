@@ -4475,5 +4475,16 @@
         "QTY": "1",
         "VỊ TRÍ": "SHE",
         "PIC": "LY"
+    },
+    {
+        "DATE": "12/17/26",
+        "STATUS": "PART IN",
+        "LOG": "",
+        "KHO": "FMA",
+        "PART NUMBER": "2UHEHC000100",
+        "DETAIL": "RH02 head  S/NO: 1339",
+        "QTY": "1",
+        "VỊ TRÍ": "SHE",
+        "PIC": "LY"
     }
 ]
