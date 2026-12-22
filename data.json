@@ -4519,5 +4519,16 @@
         "QTY": "1",
         "VỊ TRÍ": "D7",
         "PIC": "THỜI"
+    },
+    {
+        "DATE": "12/22/26",
+        "STATUS": "PART OUT",
+        "LOG": "",
+        "KHO": "FMA",
+        "PART NUMBER": "2UHEHC000100",
+        "DETAIL": "RH02 head  S/NO: 1339",
+        "QTY": "1",
+        "VỊ TRÍ": "D7",
+        "PIC": "THỜI"
     }
 ]
